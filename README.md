@@ -46,7 +46,7 @@ Clinical trials generate large amounts of structured and unstructured data. Pred
 ## Setup & Installation
 1. **Clone the repository:**
 	```powershell
-	git clone https://github.com/Harsh-IITG/Clinical-Trial-Outcome-Prediction.git
+	git clone https://github.com/archis100/Clinical-Trial-Outcome-Prediction.git
 	cd Clinical-Trial-Outcome-Prediction-main
 	```
 2. **Install dependencies:**
