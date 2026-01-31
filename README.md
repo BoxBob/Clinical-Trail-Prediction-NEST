@@ -3,9 +3,6 @@
 
 Predict the completion status ("Completed" or "Not Completed") of clinical trials using structured and unstructured data such as study design, criteria, adverse events, and more. This project was developed for the Novartis Hackathon and leverages an ensemble of Random Forest and BioBERT models for robust predictions.
 
-## 🚀 Deployed Demo
-
-[Try the app on Hugging Face Spaces](https://huggingface.co/spaces/archis99/clinical-trial-prediction)
 
 *Sample Output (screenshot):*
 ![Clinical-Trial-Outcome-Prediction](assets/demo_screenshot.jpg)
@@ -69,8 +66,6 @@ cd frontend
 streamlit run app.py
 ```
 
-### Try Online
-- [Hugging Face Space](https://huggingface.co/spaces/archis99/clinical-trial-prediction)
 
 ## API Endpoints
 - `GET /health` — Health check
